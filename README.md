@@ -6,7 +6,7 @@ ReSPLIN compresses pretrained decoder-only language models without retraining or
 
 > **Status:** Code is being prepared for release. This page currently describes the method and results.
 
-![ReSPLIN drawn as a mushroom: Root layers at both ends kept dense, Stem layers with narrowed MLPs, and Cap layers split into low-rank factors](assets/overview.png)
+![Animation of ReSPLIN: the Root, Stem and Cap steps, then results for three models, four datasets and eight compression methods](assets/overview.gif)
 
 **[Open the interactive guide](https://farizanai.github.io/resplin/)** to explore the layers, try the pruning steps and compare results.
 
