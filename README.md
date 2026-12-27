@@ -8,7 +8,7 @@ ReSPLIN compresses pretrained decoder-only language models without retraining or
 
 ![ReSPLIN drawn as a mushroom: Root layers at both ends kept dense, Stem layers with narrowed MLPs, and Cap layers split into low-rank factors](assets/overview.png)
 
-**[Open the interactive guide](https://farizanai.github.io/ResPLIN/)** to explore the layers, try the pruning steps and compare results.
+**[Open the interactive guide](https://farizanai.github.io/resplin/)** to explore the layers, try the pruning steps and compare results.
 
 ## How it works
 
